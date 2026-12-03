@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Vidushi Subasingha! 👋
 
-<!--
-**vidu-subasingha/vidu-subasingha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Applied Data Science Undergraduate at General Sir John Kotelawala Defence University.
 
-Here are some ideas to get you started:
+💡 Interested in Data Science, Data Analytics, Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Exploring Python, SQL, R, Data Visualization and Machine Learning.
+
+📊 Passionate about transforming data into meaningful insights and developing practical solutions to real-world problems.
+
+🚀 Currently building projects in Data Science, Machine Learning and Data Engineering.
+
+Let's connect and learn together!
